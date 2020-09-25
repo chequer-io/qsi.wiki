@@ -1,5 +1,3 @@
-# Feature: No Table
-
 테이블이 없는 쿼리에 대한 기능입니다.
 
 ## Supported Language
