@@ -1,4 +1,4 @@
-# Feature: Trace Hidden Column
+# Feature: Hidden Column Compilation
 
 숨겨진 컬럼을 추적하는 기능을 제공합니다.
 
