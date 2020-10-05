@@ -1,7 +1,5 @@
 숨겨진 컬럼을 추적하는 기능을 제공합니다.
 
-TODO: IncludeInvisibleColumns이 true가 되는 조건 확인
-
 ## Supported Language
 
 &#x2714; = 지원하는 기능  
@@ -35,7 +33,7 @@ Columns
 
 ----
 
-### Expected QSI Tree
+### QSI Tree Result
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -53,7 +51,7 @@ Columns
     - **[IQsiTableAccessNode](table_table_access)**
       - `Identifier` = `sample_table`
 
-### Analyze Result
+### Expected QSI Tree
 
 - **cmin** (derived)
   - **cmin**
