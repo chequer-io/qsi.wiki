@@ -42,7 +42,7 @@ Columns
 
 ----
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -53,7 +53,7 @@ Columns
     - **[IQsiTableAccessNode](table_table_access)**
       - `Identifier` = `sample_view`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **view_column1** (derived)
   - **view_column1**

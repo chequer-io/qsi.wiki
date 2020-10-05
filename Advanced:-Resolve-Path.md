@@ -1,5 +1,3 @@
-# Feature: Resolve Path
-
 테이블 이름에서 전체 경로를 유추하는 기능을 제공합니다.
 
 ## Supported Language

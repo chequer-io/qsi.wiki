@@ -1,5 +1,3 @@
-# Feature: CASE .. WHEN .. THEN
-
 Case문 내에서 사용된 컬럼 레퍼런스를 추적하는 기능을 제공합니다.
 
 ## Supported Language
@@ -37,7 +35,7 @@ Columns
 
 ----
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -79,7 +77,7 @@ Columns
     - **[IQsiTableAccessNode](table_table_access)**
       - `Identifier` = `sample_table`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **{Anonymous expression}** (derived)
   - Reference : `sample_table`.`sample_column1`  
@@ -114,7 +112,7 @@ Columns
 
 ----
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -168,7 +166,7 @@ Columns
       - `Identifier` = `sample_table`
 
 
-### Expected QSI Tree
+### Analyze Result
 
 - **{Anonymous expression}** (derived)
   - Reference : `sample_table`.`sample_column1`  

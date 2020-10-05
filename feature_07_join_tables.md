@@ -37,7 +37,7 @@ Columns = age, uid
 
 ----
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -72,7 +72,7 @@ Columns = age, uid
             - **[IQsiAliasNode](interface_alias)**
               - `Name` = `r`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **name** (derived)
   - **name** (join)
@@ -120,7 +120,7 @@ Database.Table = `sample_db`.`right_table`
 
 Columns = age, uid
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -142,7 +142,7 @@ Columns = age, uid
             - **[IQsiDeclaredColumnNode](column_declared_column)**
               - `Name` = `uid`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **uid** (derived)
   - **uid** (join)
@@ -177,7 +177,7 @@ Database.Table = `sample_db`.`right_table`
 
 Columns = age, uid
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -206,7 +206,7 @@ Columns = age, uid
             - **[IQsiTableAccessNode](table_table_access)**
               - `Identifier` = `right_table`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **name** (derived)
   - **name** (join)

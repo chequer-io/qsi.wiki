@@ -16,7 +16,7 @@
 SELECT 1 AS a, 2, 'test' AS T
 ```
 
-### QSI Tree Result
+### Expected QSI Tree
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
     - **[IQsiColumnsDeclarationNode](interface_columns_declaration)**
@@ -43,7 +43,7 @@ SELECT 1 AS a, 2, 'test' AS T
             - **[IQsiAliasNode](interface_alias)**
               - `Name` = `T`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **a {expression}** (derived)
   - Reference : No Reference  

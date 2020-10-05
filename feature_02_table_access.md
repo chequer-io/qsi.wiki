@@ -26,7 +26,7 @@ Database.Table = `sample_db`.`sample_table`
 
 Columns = sample_column1, sample_column2
 
-### QSI Tree Result
+### Expected QSI Tree
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
     - **[IQsiColumnsDeclarationNode](interface_columns_declaration)**
@@ -36,7 +36,7 @@ Columns = sample_column1, sample_column2
     - **[IQsiTableAccessNode](table_table_access)**
       - `Identifier` = `sample_table`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **sample_column1** (derived)
   - **sample_column1** (table: sample_db.sample_table)
@@ -65,7 +65,7 @@ Columns = sample_column1, sample_column2, sample_column3
 
 ----
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -79,7 +79,7 @@ Columns = sample_column1, sample_column2, sample_column3
     - **[IQsiTableAccessNode](table_table_access)**
       - `Identifier` = `sample_table`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **sample_column1** (derived)
   - **sample_column1** (table: sample_db.sample_table)

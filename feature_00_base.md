@@ -18,11 +18,11 @@
 
 ```
 
-### QSI Tree Result
+### Expected QSI Tree
 - **1 Level Tree**
     - `Properties`
         - **2 Level Tree**
             - `Property` = `Value`
 
             
-### Expected QSI Tree
+### Analyze Result

@@ -1,5 +1,3 @@
-# Feature: Trace Hidden Column
-
 숨겨진 컬럼을 추적하는 기능을 제공합니다.
 
 TODO: IncludeInvisibleColumns이 true가 되는 조건 확인
@@ -37,7 +35,7 @@ Columns
 
 ----
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -55,7 +53,7 @@ Columns
     - **[IQsiTableAccessNode](table_table_access)**
       - `Identifier` = `sample_table`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **cmin** (derived)
   - **cmin**

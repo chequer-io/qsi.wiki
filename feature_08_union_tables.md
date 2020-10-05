@@ -36,7 +36,7 @@ Columns = b, d
 
 ----
 
-### QSI Tree Result
+### Expected QSI Tree
 - **[IQsiCompositeTableNode](table_composite_table)**
   - `Sources`
     - **[IQsiDerivedTableNode](table_derived_table)**
@@ -62,7 +62,7 @@ Columns = b, d
         - **[IQsiTableAccessNode](table_table_access)**
           - `Identifier` = `actor`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **a** (union)
   - **a** (derived)

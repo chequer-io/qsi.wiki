@@ -31,7 +31,7 @@ Columns = sample_column1, sample_column2
 
 ----
 
-### QSI Tree Result
+### Expected QSI Tree
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Directives`
     - **[IQsiTableDirectivesNode](interface_table_directives)**
@@ -71,7 +71,7 @@ Columns = sample_column1, sample_column2
     - **[IQsiTableAccessNode](table_table_access)**
       - `Identifier` = `cte`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **sample_column1** (derived)
   - **sample_column1** (derived:cte)
@@ -98,7 +98,7 @@ WITH cte (c1, c2) AS (SELECT * from sample_table)
 SELECT * FROM cte
 ```
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Directives`
@@ -139,7 +139,7 @@ SELECT * FROM cte
     - **[IQsiTableAccessNode](table_table_access)**
       - `Identifier` = `cte`
 
-### Expected QSI Tree
+### Analyze Result
 
 
 - **c1** (derived)
@@ -175,7 +175,7 @@ WITH RECURSIVE cte AS (
 SELECT * FROM cte
 ```
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Directives`
@@ -235,7 +235,7 @@ SELECT * FROM cte
       - `Identifier` = `cte`
 
 
-### Expected QSI Tree
+### Analyze Result
 
 - **n {expression}** (derived)
   - **n {expression}** (derived: cte)

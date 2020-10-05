@@ -18,7 +18,7 @@
 SELECT * FROM (VALUES (1, 2), (3, 4)) AS inline_table(a, b)
 ```
 
-### QSI Tree Result
+### Expected QSI Tree
 
 - **[IQsiDerivedTableNode](table_derived_table)**
   - `Columns`
@@ -61,7 +61,7 @@ SELECT * FROM (VALUES (1, 2), (3, 4)) AS inline_table(a, b)
               - `Value` = `4`
               - `Type` = `Numeric`
 
-### Expected QSI Tree
+### Analyze Result
 
 - **a** (derived)
   - **a**
